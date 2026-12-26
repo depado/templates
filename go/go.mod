@@ -5,7 +5,7 @@ go 1.26
 require (
 	{{ if .gin -}}
 	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	{{- if .gin_otel }}
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
 	go.opentelemetry.io/contrib/exporters/autoexport v0.73.0
